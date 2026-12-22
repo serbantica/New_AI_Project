@@ -1,4 +1,4 @@
-# 🚀 Watsonx Orchestrate MVP Proposals – Agent Development Kit (ADK)
+# 🚀 Orchestrate MVP Proposals – Agent Development Kit (ADK)
 
 ---
 
@@ -42,7 +42,7 @@ Procurement Managers, Supply Ops, Logistics Analysts
 
 ### 🧭 Journey & ADK Implementation
 1. **Data Ingest Tool**: Python/OpenAPI tool reads Excel + shipping APIs  
-2. **Forecast Agent**: ML model (watsonx.ai via external agent) assesses delay risk  
+2. **Forecast Agent**: ML model (via external agent) assesses delay risk  
 3. **Supplier Health Agent**: monitors news via RAG tool + webhook  
 4. **Decision Agent**: evaluates alternatives, orchestrates via collaborator call  
 5. **Action Agent**: sends recommended steps to MS Teams via tool  

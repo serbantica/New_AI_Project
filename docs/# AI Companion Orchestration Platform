@@ -214,7 +214,7 @@ persona:
 - Record 3 video scenarios
 - Outreach:
   - 20 LinkedIn messages to product leads at target companies
-  - 5 intros via your IBM/Azure network
+  - 5 intros via your cloud provider network (AWS, Azure, Google Cloud, IBM)
   - 2 conference demos (CES, HIMSS, or Aging2.0)
 
 **Success:** 1 signed LOI for pilot
